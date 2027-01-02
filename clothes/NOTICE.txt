@@ -1,0 +1,16 @@
+clothes.onnx tells clothes from the person wearing them: tops, lower pieces and
+full-length pieces. It runs on the device, in browsers (../cutout/worker.js) and
+in the Android app, which packs this same file.
+
+  Cloth Segmentation by Levin Dabhi, a U^2-Net.
+  https://github.com/levindabhi/cloth-segmentation
+  Licensed under the MIT License: see LICENSE-cloth-segmentation.txt.
+  ONNX file from https://github.com/danielgatis/rembg (u2net_cloth_seg.onnx).
+  Changed by scripts/models/shrink_clothes_model.py: any input size, only the
+  final output, weights stored in 8 bits.
+
+  The U^2-Net design is licensed under the Apache License 2.0:
+  see ../cutout/LICENSE-u2net.txt.
+
+  On Android it is run by ONNX Runtime, Copyright (c) Microsoft Corporation,
+  MIT License: https://github.com/microsoft/onnxruntime
